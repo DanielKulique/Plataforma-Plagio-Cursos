@@ -1,0 +1,562 @@
+{
+  "version": 1,
+  "course": {
+    "name": "Plágio: não copie essa ideia 4.0",
+    "hours": 6
+  },
+  "class": {
+    "name": "Turma de validação",
+    "status": "FECHADA",
+    "teacherEmail": "professor.bootstrap@example.test",
+    "startDate": "2026-09-30",
+    "endDate": null
+  },
+  "users": {
+    "admin": {
+      "name": "Administrador de teste",
+      "email": "admin.bootstrap@example.test",
+      "role": "ADMIN"
+    },
+    "teacher": {
+      "name": "Professor de teste",
+      "email": "professor.bootstrap@example.test",
+      "role": "PROFESSOR"
+    }
+  },
+  "adminEmail": "admin.bootstrap@example.test",
+  "lessons": [
+    {
+      "order": 1,
+      "title": "Aula de validação 1",
+      "contents": [
+        {
+          "type": "VIDEO",
+          "title": "Material de validação 1",
+          "url": "https://www.youtube.com/watch?v=00000000001",
+          "order": 1
+        },
+        {
+          "type": "LINK",
+          "title": "Material de validação 2",
+          "url": "https://materiais.example.test/2",
+          "order": 2
+        },
+        {
+          "type": "PDF",
+          "title": "Material de validação 3",
+          "file": "fixture-3.pdf",
+          "sourceUrl": "https://materiais.example.test/3",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Aula de validação 2",
+      "contents": [
+        {
+          "type": "VIDEO",
+          "title": "Material de validação 4",
+          "url": "https://www.youtube.com/watch?v=00000000004",
+          "order": 4
+        },
+        {
+          "type": "PDF",
+          "title": "Material de validação 5",
+          "file": "fixture-5.pdf",
+          "sourceUrl": "https://materiais.example.test/5",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Aula de validação 3",
+      "contents": [
+        {
+          "type": "VIDEO",
+          "title": "Material de validação 6",
+          "url": "https://www.youtube.com/watch?v=00000000006",
+          "order": 6
+        },
+        {
+          "type": "PDF",
+          "title": "Material de validação 7",
+          "file": "fixture-7.pdf",
+          "sourceUrl": "https://materiais.example.test/7",
+          "order": 7
+        },
+        {
+          "type": "PDF",
+          "title": "Material de validação 8",
+          "file": "fixture-8.pdf",
+          "sourceUrl": "https://materiais.example.test/8",
+          "order": 8
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Aula de validação 4",
+      "contents": [
+        {
+          "type": "VIDEO",
+          "title": "Material de validação 9",
+          "url": "https://www.youtube.com/watch?v=00000000009",
+          "order": 9
+        },
+        {
+          "type": "PDF",
+          "title": "Material de validação 10",
+          "file": "fixture-10.pdf",
+          "sourceUrl": "https://materiais.example.test/10",
+          "order": 10
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Aula de validação 5",
+      "contents": [
+        {
+          "type": "VIDEO",
+          "title": "Material de validação 11",
+          "url": "https://www.youtube.com/watch?v=00000000011",
+          "order": 11
+        },
+        {
+          "type": "LINK",
+          "title": "Material de validação 12",
+          "url": "https://materiais.example.test/12",
+          "order": 12
+        },
+        {
+          "type": "XLSX",
+          "title": "Material de validação 13",
+          "file": "fixture-13.xlsx",
+          "sourceUrl": "https://materiais.example.test/13",
+          "publicationStatus": "XLSX_EXTERNAL_URL_PENDING",
+          "order": 13
+        },
+        {
+          "type": "XLSX",
+          "title": "Material de validação 14",
+          "file": "fixture-14.xlsx",
+          "sourceUrl": "https://materiais.example.test/14",
+          "publicationStatus": "XLSX_EXTERNAL_URL_PENDING",
+          "order": 14
+        },
+        {
+          "type": "PDF",
+          "title": "Material de validação 15",
+          "file": "fixture-15.pdf",
+          "sourceUrl": "https://materiais.example.test/15",
+          "publicationStatus": "UKRIO_PDF_PENDING_SAFE_SOURCE",
+          "order": 15
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "title": "Aula de validação 6",
+      "contents": [
+        {
+          "type": "VIDEO",
+          "title": "Material de validação 16",
+          "url": "https://www.youtube.com/watch?v=00000000016",
+          "order": 16
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "title": "Aula de validação 7",
+      "contents": [
+        {
+          "type": "VIDEO",
+          "title": "Material de validação 17",
+          "url": "https://www.youtube.com/watch?v=00000000017",
+          "order": 17
+        },
+        {
+          "type": "LINK",
+          "title": "Material de validação 18",
+          "url": "https://materiais.example.test/18",
+          "order": 18
+        },
+        {
+          "type": "LINK",
+          "title": "Material de validação 19",
+          "url": "https://materiais.example.test/19",
+          "order": 19
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "title": "Aula de validação 8",
+      "contents": [
+        {
+          "type": "VIDEO",
+          "title": "Material de validação 20",
+          "url": "https://www.youtube.com/watch?v=00000000020",
+          "order": 20
+        },
+        {
+          "type": "PDF",
+          "title": "Material de validação 21",
+          "file": "fixture-21.pdf",
+          "sourceUrl": "https://materiais.example.test/21",
+          "order": 21
+        },
+        {
+          "type": "PDF",
+          "title": "Material de validação 22",
+          "file": "fixture-22.pdf",
+          "sourceUrl": "https://materiais.example.test/22",
+          "order": 22
+        },
+        {
+          "type": "PDF",
+          "title": "Material de validação 23",
+          "file": "fixture-23.pdf",
+          "sourceUrl": "https://materiais.example.test/23",
+          "order": 23
+        },
+        {
+          "type": "PDF",
+          "title": "Material de validação 24",
+          "file": "fixture-24.pdf",
+          "sourceUrl": "https://materiais.example.test/24",
+          "order": 24
+        },
+        {
+          "type": "PDF",
+          "title": "Material de validação 25",
+          "file": "fixture-25.pdf",
+          "sourceUrl": "https://materiais.example.test/25",
+          "order": 25
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "title": "Aula de validação 9",
+      "contents": []
+    }
+  ],
+  "assessments": [
+    {
+      "title": "Simulado de validação",
+      "description": "Avaliação sintética para validar o importador.",
+      "type": "EXERCICIO",
+      "final": false,
+      "lessonOrder": 9,
+      "order": 1,
+      "active": false,
+      "complete": true,
+      "sourceFile": "fonte-exemplo-1.pdf",
+      "declaredPoints": 180,
+      "questions": [
+        {
+          "order": 1,
+          "text": "Questão de validação 1",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2",
+            "Alternativa de validação 3",
+            "Alternativa de validação 4"
+          ],
+          "points": 1,
+          "answerStatus": "PROPOSTO",
+          "correctOption": null,
+          "complete": true
+        },
+        {
+          "order": 2,
+          "text": "Questão de validação 2",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2",
+            "Alternativa de validação 3",
+            "Alternativa de validação 4"
+          ],
+          "points": 1,
+          "answerStatus": "REVISAR",
+          "correctOption": null,
+          "complete": true
+        },
+        {
+          "order": 3,
+          "text": "Questão de validação 3",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2",
+            "Alternativa de validação 3",
+            "Alternativa de validação 4"
+          ],
+          "points": 1,
+          "answerStatus": "CONFIRMADO",
+          "correctOption": 1,
+          "complete": true
+        },
+        {
+          "order": 4,
+          "text": "Questão de validação 4",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2",
+            "Alternativa de validação 3",
+            "Alternativa de validação 4"
+          ],
+          "points": 1,
+          "answerStatus": "PROPOSTO",
+          "correctOption": null,
+          "complete": true
+        },
+        {
+          "order": 5,
+          "text": "Questão de validação 5",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2"
+          ],
+          "points": 1,
+          "answerStatus": "CONFIRMADO",
+          "correctOption": 1,
+          "complete": true
+        },
+        {
+          "order": 6,
+          "text": "Questão de validação 6",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2"
+          ],
+          "points": 1,
+          "answerStatus": "PROPOSTO",
+          "correctOption": null,
+          "complete": true
+        },
+        {
+          "order": 7,
+          "text": "Questão de validação 7",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2",
+            "Alternativa de validação 3"
+          ],
+          "points": 1,
+          "answerStatus": "CONFIRMADO",
+          "correctOption": 1,
+          "complete": true
+        },
+        {
+          "order": 8,
+          "text": "Questão de validação 8",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2"
+          ],
+          "points": 1,
+          "answerStatus": "CONFIRMADO",
+          "correctOption": 1,
+          "complete": true
+        },
+        {
+          "order": 9,
+          "text": "Questão de validação 9",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2"
+          ],
+          "points": 1,
+          "answerStatus": "CONFIRMADO",
+          "correctOption": 1,
+          "complete": true
+        },
+        {
+          "order": 10,
+          "text": "Questão de validação 10",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2"
+          ],
+          "points": 1,
+          "answerStatus": "CONFIRMADO",
+          "correctOption": 1,
+          "complete": true
+        },
+        {
+          "order": 11,
+          "text": "Questão de validação 11",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2"
+          ],
+          "points": 1,
+          "answerStatus": "CONFIRMADO",
+          "correctOption": 1,
+          "complete": true
+        },
+        {
+          "order": 12,
+          "text": "Questão de validação 12",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2"
+          ],
+          "points": 1,
+          "answerStatus": "PROPOSTO",
+          "correctOption": null,
+          "complete": true
+        },
+        {
+          "order": 13,
+          "text": "Questão de validação 13",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2",
+            "Alternativa de validação 3",
+            "Alternativa de validação 4"
+          ],
+          "points": 1,
+          "answerStatus": "CONFIRMADO",
+          "correctOption": 1,
+          "complete": true
+        },
+        {
+          "order": 14,
+          "text": "Questão de validação 14",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2"
+          ],
+          "points": 1,
+          "answerStatus": "PROPOSTO",
+          "correctOption": null,
+          "complete": true
+        },
+        {
+          "order": 15,
+          "text": "Questão de validação 15",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2",
+            "Alternativa de validação 3"
+          ],
+          "points": 1,
+          "answerStatus": "PROPOSTO",
+          "correctOption": null,
+          "complete": true
+        },
+        {
+          "order": 16,
+          "text": "Questão de validação 16",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2",
+            "Alternativa de validação 3"
+          ],
+          "points": 1,
+          "answerStatus": "CONFIRMADO",
+          "correctOption": 1,
+          "complete": true
+        },
+        {
+          "order": 17,
+          "text": "Questão de validação 17",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2",
+            "Alternativa de validação 3"
+          ],
+          "points": 1,
+          "answerStatus": "CONFIRMADO",
+          "correctOption": 1,
+          "complete": true
+        },
+        {
+          "order": 18,
+          "text": "Questão de validação 18",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2",
+            "Alternativa de validação 3"
+          ],
+          "points": 1,
+          "answerStatus": "CONFIRMADO",
+          "correctOption": 1,
+          "complete": true
+        }
+      ]
+    },
+    {
+      "title": "Teste Final de validação",
+      "type": "PROVA",
+      "final": true,
+      "lessonOrder": 9,
+      "order": 2,
+      "active": false,
+      "complete": false,
+      "sourceFile": "fonte-exemplo-2.pdf",
+      "declaredPoints": 100,
+      "questions": [
+        {
+          "order": 1,
+          "text": "Questão de validação 1",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2"
+          ],
+          "points": null,
+          "answerStatus": "CONFIRMADO",
+          "correctOption": 1,
+          "complete": true
+        },
+        {
+          "order": 2,
+          "text": "Questão de validação 2",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2",
+            "Alternativa de validação 3",
+            "Alternativa de validação 4"
+          ],
+          "points": null,
+          "answerStatus": "PROPOSTO",
+          "correctOption": null,
+          "complete": true
+        },
+        {
+          "order": 3,
+          "text": "Questão de validação 3",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2",
+            "Alternativa de validação 3"
+          ],
+          "points": null,
+          "answerStatus": "CONFIRMADO",
+          "correctOption": 1,
+          "complete": true
+        },
+        {
+          "order": 4,
+          "text": "Questão de validação 4",
+          "options": [
+            "Alternativa de validação 1",
+            "Alternativa de validação 2"
+          ],
+          "points": null,
+          "answerStatus": "PROPOSTO",
+          "correctOption": null,
+          "complete": false
+        }
+      ],
+      "description": "Avaliação sintética para validar o importador."
+    }
+  ],
+  "sources": [],
+  "synthetic": true
+}

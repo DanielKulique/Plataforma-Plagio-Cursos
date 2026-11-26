@@ -1,0 +1,16 @@
+name: plataforma-plagio-cursos-production
+
+# Always combine with compose.yaml. A new database is initialized by db:migrate.
+# Do not mount schema.sql/identity initialization: that would require a baseline.
+services:
+  db:
+    volumes: !override
+      - mysql_data:/var/lib/mysql
+  app:
+    build:
+      args:
+        APP_RELEASE_SHA: ${APP_RELEASE_SHA:?Defina o SHA confirmado no GitHub}
+    environment:
+      APP_RELEASE_SHA: ${APP_RELEASE_SHA:?Defina o SHA confirmado no GitHub}
+      APP_ENV: production
+      DETECTOR_ENABLED: 'false'

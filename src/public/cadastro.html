@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro — Plágio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Work+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/layouts.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <link rel="stylesheet" href="/css/utilities.css">
+</head>
+<body class="auth-page auth-page--register">
+
+<a class="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
+
+<main class="auth-shell" id="conteudo-principal" tabindex="-1">
+<section class="auth-card" aria-labelledby="titulo-cadastro">
+  <div class="auth-card-header">
+    <a class="auth-brand" href="/index.html" aria-label="Plágio — voltar ao catálogo">
+      <img class="brand-mark brand-logo" src="/assets/landing/papagaio-detalhado.webp" width="256" height="256" alt="" aria-hidden="true">
+      <div>
+        <div class="auth-brand-text">Plágio</div>
+        <div class="auth-brand-sub">Não Copie Essa Ideia</div>
+      </div>
+    </a>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema">
+      <span class="icon-moon" aria-hidden="true">🌙</span>
+      <span class="icon-sun" aria-hidden="true">☀️</span>
+    </button>
+  </div>
+
+  <p class="auth-kicker">Crie seu acesso</p>
+  <h1 class="auth-title" id="titulo-cadastro">Criar conta</h1>
+  <p class="auth-subtitle">Preencha os dados para começar na plataforma.</p>
+
+  <form id="form-cadastro" class="auth-form" aria-busy="false">
+    <div class="form-group">
+      <label for="nome_completo">Nome completo</label>
+      <input type="text" id="nome_completo" name="nome_completo" placeholder="Seu nome completo" minlength="3" required>
+    </div>
+
+    <div class="form-group">
+      <label for="cpf">CPF (somente números)</label>
+      <input type="text" id="cpf" name="cpf" inputmode="numeric" maxlength="11" placeholder="00000000000" required>
+    </div>
+
+    <div class="form-group">
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" placeholder="voce@email.com" autocomplete="email" required>
+    </div>
+
+    <div class="form-group">
+      <label for="senha">Senha</label>
+      <input type="password" id="senha" name="senha" minlength="8" placeholder="Crie uma senha forte" autocomplete="new-password" aria-describedby="senha-ajuda" required>
+      <small class="field-help" id="senha-ajuda">
+        Use pelo menos 8 caracteres com letra maiúscula, minúscula, número e símbolo.
+      </small>
+    </div>
+
+    <div class="form-group">
+      <label for="confirmar_senha">Repita sua senha</label>
+      <input type="password" id="confirmar_senha" name="confirmar_senha" minlength="8" placeholder="Confirme sua senha" autocomplete="new-password" required>
+    </div>
+
+    <button type="submit" class="btn-submit" data-idle-label="Cadastrar">Cadastrar</button>
+  </form>
+
+  <p id="mensagem-cadastro" class="auth-message status-message" role="status" aria-live="polite" aria-atomic="true"></p>
+
+  <div class="auth-links">
+    <p>Já possui conta? <a href="/login.html">Entrar</a></p>
+  </div>
+
+  <!-- Bloco pos-cadastro (aparece apos sucesso) -->
+  <div id="bloco-pos-cadastro" class="post-register" role="status" aria-live="polite" hidden>
+    <p class="post-register-title">Cadastro realizado!</p>
+    <p id="texto-pos-cadastro" class="post-register-text">Sua conta está pendente de confirmação.</p>
+    <p class="post-register-action">
+      <a id="link-confirmar-email" href="/verificar-email.html" class="btn btn-primary">Confirmar e-mail agora</a>
+      <button id="botao-reenviar-codigo" type="button" class="btn btn-secondary">Reenviar código</button>
+    </p>
+  </div>
+
+  <div class="auth-links">
+    <p><a href="/index.html">← Voltar para o catálogo</a></p>
+  </div>
+</section>
+</main>
+
+<script type="module" src="/js/theme.js"></script>
+<script type="module" src="/js/cadastro.js"></script>
+</body>
+</html>

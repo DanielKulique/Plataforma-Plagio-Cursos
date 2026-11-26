@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curso — Sala Virtual — Plágio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Work+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/layouts.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <link rel="stylesheet" href="/css/utilities.css">
+</head>
+<body class="academic-page academic-page--student classroom-page" data-session-state="loading" data-session-protected>
+<a class="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
+<div data-academic-header="student" data-current-area="student"></div>
+
+<main class="academic-main" id="conteudo-principal" tabindex="-1">
+  <div id="breadcrumbs"></div>
+  <section class="academic-panel course-masthead" aria-labelledby="titulo-turma">
+    <div>
+      <h1 id="titulo-turma">Carregando curso...</h1>
+      <p id="nome-curso">Validando seu acesso à turma.</p>
+      <p class="course-masthead__meta">
+        <span id="periodo-turma">Período não informado</span>
+        <span id="status-turma" class="badge badge--neutral">Carregando</span>
+      </p>
+    </div>
+    <div class="academic-progress academic-progress--compact">
+      <div class="academic-progress__header"><span>Progresso</span><strong id="progresso-label">0%</strong></div>
+      <div id="progress-bar" class="progress-bar-container" role="progressbar" aria-label="Progresso no curso" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div id="progress-bar-fill" class="progress-bar-fill"></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="course-navigation" class="course-navigation-host"></div>
+  <p id="mensagem-curso" class="ui-message is-info" role="status" aria-live="polite">Carregando visão geral.</p>
+
+  <ul class="hub-grid" aria-label="Áreas do curso">
+    <li class="hub-card"><a id="link-aulas" href="#"><h2>Aulas</h2><p>Estude os materiais organizados por aula.</p><span class="hub-card__action">Continuar</span></a></li>
+    <li class="hub-card"><a id="link-avaliacoes" href="#"><h2>Avaliações</h2><p>Consulte exercícios e provas em uma área própria.</p><span class="hub-card__action">Abrir</span></a></li>
+    <li class="hub-card"><a id="link-progresso" href="#"><h2>Meu progresso</h2><p id="resumo-progresso">Acompanhe trilha, atividades e situação acadêmica.</p><span class="hub-card__action">Ver detalhes</span></a></li>
+    <li class="hub-card"><a id="link-certificado" href="#"><h2>Certificado</h2><p>Consulte disponibilidade, documento ativo e versões anteriores.</p><span class="hub-card__action">Consultar</span></a></li>
+  </ul>
+</main>
+
+<script type="module" src="/js/academic-area.js"></script>
+<script type="module" src="/js/theme.js"></script>
+<script type="module" src="/js/navigation.js"></script>
+<script type="module" src="/js/sala-aula-hub.js"></script>
+</body>
+</html>
