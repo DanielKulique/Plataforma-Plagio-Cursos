@@ -40,12 +40,15 @@ function app() {
 
 describe('rotas da análise indexada', () => {
     beforeEach(() => {
+        jest.replaceProperty(process, 'env', { ...process.env, DETECTOR_ENABLED: 'true' });
         jest.clearAllMocks();
         resetIndexedAnalysisRateLimits();
         service.analisar.mockResolvedValue(analysis);
         service.status.mockResolvedValue({ enabled: true, loaded: true, ready: true, vector_count: 2, warnings: [] });
         service.reload.mockResolvedValue({ changed: false, current: { enabled: true, loaded: true, ready: true, vector_count: 2, warnings: [] } });
     });
+
+    afterEach(() => jest.restoreAllMocks());
 
     test('exige autenticação e autoriza ALUNO, PROFESSOR e ADMIN na análise', async () => {
         await request(app()).post('/api/analises/similaridade').send({ text: 'Texto sintético.' }).expect(401);
