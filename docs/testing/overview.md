@@ -1,0 +1,81 @@
+# Testes
+
+A validação combina Jest, integração com MySQL, lint e verificações de assets/isolamento.
+Escolha os comandos pelo risco da alteração. Resultados históricos não substituem executar
+os testes relevantes quando código ou infraestrutura mudam.
+
+## Preparar ambiente e MySQL de teste
+
+Siga a [instalação](../getting-started/installation.md) e preencha `.env.test` inteiro.
+Configure `TEST_SEED_PASSWORD`, JWT exclusivo e `DB_NAME=DB_ENVIRONMENT_IDENTITY=plataforma_cursos_test`.
+
+`npm run test:integration` provisiona por conta própria um MySQL 8.4 descartável, valida o
+alvo fixo `127.0.0.1:33307`, aplica migrations e fixtures e remove o serviço e seus dados ao
+terminar. Não inicie outro serviço nessa porta em paralelo. Em CI, o comando usa o MySQL
+efêmero provisionado pelo workflow. Nunca use MySQL nativo ou outro endpoint como fallback.
+
+## Comandos
+
+| Comando | Escopo |
+| --- | --- |
+| `npm test` | Jest principal, cobertura, execução sequencial e detectOpenHandles |
+| `npm run test:integration` | Jest separado, MySQL Docker efêmero em `127.0.0.1:33307` |
+| `npm run test:migrations:unit` | Parser/ledger/checksum e contrato estrutural |
+| `npm run test:integration -- migration-contract.integration.test.js` | Bootstrap, upgrade e drift no MySQL de teste |
+| `npm run test:security` | Recorte existente de segurança; não substitui todos os testes de segurança |
+| `npm run lint` | ESLint |
+| `npm run build` | Isolamento estático do banco e assets de produção |
+| `npm run test:all` | Lint + Jest principal + integração + build |
+| `npm run test:stability` | Conjunto completo duas vezes sem retry |
+| `npm run test:e2e:smoke` | Browser smoke em Chromium, app e MySQL descartáveis |
+| `npm run test:e2e` | E2E completo em Chromium |
+| `npm run test:e2e:firefox-critical` | Smoke crítico em Firefox |
+| `npm run test:e2e:webkit` | Smoke crítico em WebKit |
+| `npm run test:matrix` | Regenera inventário de páginas, endpoints e evidências |
+
+O Compose E2E usa sua própria instância MySQL sem porta publicada, em rede privada, e só
+expõe a aplicação em `127.0.0.1:3400` (porta local padrão). Não usa o MySQL de integração em 33307 nem o serviço
+local em 3306. Veja [e2e.md](e2e.md) para setup, execução e depuração.
+
+A suíte principal exclui `src/__tests__/integration`. Cobertura global mínima configurada:
+50% em branches, funções, linhas e statements. `coverage/` é saída gerada ignorada pelo Git.
+Testes de fixtures PDF válidos, corrompidos e criptografados são necessários: não os remova
+como arquivos temporários.
+
+## Áreas cobertas
+
+Há contratos de autenticação/CSRF/perfis, ciclos de matrícula, gates exatos de 80%/75%, conteúdo incompleto após aprovação,
+autoria concorrente, PDFs, snapshots/reemissão, storage e compensação, backup/restore,
+readiness/pool e resiliência do frontend. Testes de integração exercitam restrições MySQL e locks;
+unitários não comprovam esses comportamentos sozinhos.
+
+Smokes de staging em `scripts/smoke_*_staging.js` exigem configuração e credenciais próprias;
+alguns criam, alteram, emitem ou revogam dados. Leia o script e use cenários fictícios controlados.
+Eles não fazem parte da validação documental e não devem ser executados por simples leitura deste guia.
+
+## CI e limite conhecido
+
+O [workflow atual](../../.github/workflows/ci.yml) usa MySQL 8.4 efêmero com identidade e flags
+próprias, valida migrations/schema, roda a suíte completa, instala Chromium/Firefox/WebKit com
+as dependências Linux, executa o inventário E2E completo nos três projetos em etapas separadas e constrói a imagem.
+A identidade CI não é alternativa para integração local. A configuração do workflow não substitui
+evidência de uma execução concluída; WebKit só conta como validado quando a etapa real passa.
+
+## Documentação
+
+```bash
+python3 docs/engineering/validate_current_docs.py
+git diff --check
+```
+
+O validador percorre Markdown, links e âncoras locais, guias obrigatórios e o inventário de endpoints. A
+[matriz de cobertura](FULL_APPLICATION_TEST_MATRIX.md) é regenerável com `npm run test:matrix`.
+
+## CI no repositório de destino
+
+Configure secrets de Actions exclusivos da CI: `CI_MYSQL_ROOT_PASSWORD`,
+`CI_DB_PASSWORD`, `CI_JWT_SECRET` e `CI_TEST_SEED_PASSWORD`. Use valores descartáveis e
+distintos de qualquer ambiente operacional. Instale os browsers com
+`npx playwright install --with-deps chromium firefox webkit`. Execute
+`npm run test:e2e:all -- --project=<projeto>` separadamente para
+`chromium`, `firefox-critical` e `webkit-critical`. Cada execução cria banco e storage próprios.
